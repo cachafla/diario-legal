@@ -1,34 +1,86 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Diario by Boli Apps: Privacy Policy."><title>Diario · Privacy Policy</title><style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:720px;margin:auto;padding:32px 20px;line-height:1.65;color:#1F1B16;background:#FAF9F6}h1,h2{line-height:1.25}h1{font-family:Georgia,serif;font-style:italic;font-size:2.4rem}h2{margin-top:2rem;font-size:1.25rem}a{color:#99452f}nav{display:flex;gap:20px;flex-wrap:wrap;padding:24px 0;border-top:1px solid #d8d2c8}a:focus-visible{outline:3px solid #BD5A3F;outline-offset:4px}.date{color:#685f55}</style></head><body><main><h1>Diario Privacy Policy</h1><p class="date">Effective December 15, 2026</p>
-<p>Diario is a language-practice app developed by Boli Apps. This policy explains how we handle your information when you use the iOS app and website. Contact <a href="mailto:info@boliapps.com">info@boliapps.com</a> with privacy questions or requests.</p>
-<h2>Information we process</h2><ul>
-<li><strong>Account information:</strong> your email address, account identifier, and authentication information managed by Clerk. Your sign-in provider may also provide a name or profile image to Clerk.</li>
-<li><strong>Practice content:</strong> your writing, roleplay messages, custom scenarios, Ask Diario chats and summaries, voice transcripts, saved vocabulary and examples, reading selections, comprehension answers, generated lessons, corrections, scores, and progress assessments.</li>
-<li><strong>Purchases:</strong> your Diario account’s purchase token, App Store transaction identifiers, product, subscription expiration, refund/revocation status, and verification timestamps. Apple processes payments; Diario does not receive your payment card details.</li>
-<li><strong>Preferences and activity:</strong> your languages and levels, exercise dates and completion, streaks, voice usage, and AI permission choice.</li>
-<li><strong>Voice audio:</strong> if you allow microphone access, voice roleplay sends audio directly from your device to OpenAI. Ask Diario calls stream audio through Diario’s server to OpenAI. Diario saves transcripts and does not store raw voice recordings.</li>
-<li><strong>Technical and support information:</strong> request identifiers, requested API paths, errors, response times, client type, and information you choose to send to support. Hosting and authentication providers may process network and device information needed to operate and secure their services.</li>
-</ul>
-<h2>How we use information</h2><p>We use this information to authenticate you, provide and save exercises, generate AI replies and feedback, show your learning progress, verify subscriptions, enforce usage limits, answer support requests, and operate and secure the service. We do not sell your personal information, display third-party advertising, or track you across other companies’ apps or websites for advertising.</p>
-<h2>Optional usage analytics on iOS</h2>
-<p>You can help us understand which features people use and where they stop during a lesson. Usage analytics are off by default. You can turn on <strong>Share usage analytics</strong> during setup or in <strong>Settings → Privacy and support</strong>. This choice is separate from AI permission. You can use Diario without sharing analytics.</p>
-<p>If you turn it on, Diario sends PostHog the time of certain actions, the app name, platform, version and build, and a random identifier for your account on this installation. Actions include opening Diario, completing setup, using Ask Diario, looking up or saving a word, starting or completing lessons, viewing Diario Pro, and tapping Subscribe. We may include the type of activity or the feature you saved a word from.</p>
-<p>These events exclude your name, email, sign-in ID, lesson content, messages, audio, saved words, scores and purchase records. We do not record your screen. PostHog receives your IP address when your device connects. Diario requests that PostHog skip location enrichment and uses a placeholder for the IP field in the event.</p>
-<p>Signing out stops analytics and keeps your choice for the next time you sign in on this device. Turning the switch off stops new events and removes the local analytics identifier. If you turn it on again, you get a new identifier. Disabling analytics or deleting your account does not automatically erase events already sent to PostHog. Those events expire under our project’s retention settings.</p>
-<h2>AI processing and your choice</h2><p>Before AI practice, Diario asks for permission to share data with <strong>OpenAI</strong>. Depending on the feature, this includes exercise text, chat messages and summaries, voice transcripts, custom scenarios, vocabulary and examples, reading material and selected passages, relevant lesson history, and language and level settings. Voice practice also sends microphone audio for transcription and spoken replies. We do not intentionally include your account email or sign-in credentials in AI prompts.</p>
-<p>You may decline and continue to read saved lessons or manage your account. Withdraw permission in <strong>Settings → Withdraw AI permission</strong>. Withdrawal blocks new AI requests through the Diario API and pending progress analysis; it cannot recall requests already sent. An established voice session on another device may continue until that session ends. Permission does not replace the separate iOS microphone permission.</p>
-<p>OpenAI’s API data is not used to train its models by default unless the API customer opts in. OpenAI may retain content for abuse monitoring, normally for up to 30 days, with exceptions described in its <a href="https://developers.openai.com/api/docs/guides/your-data">API data controls</a>. Provider retention is separate from Diario’s storage. AI replies and feedback may be inaccurate.</p>
-<h2>Service providers and international processing</h2><ul>
-<li><a href="https://www.apple.com/legal/privacy/">Apple</a> processes App Store purchases and provides signed subscription status to Diario.</li>
-<li><a href="https://clerk.com/legal/privacy">Clerk</a> provides account authentication and session management, including the sign-in providers you select.</li>
-<li><a href="https://openai.com/policies/privacy-policy/">OpenAI</a> provides exercise generation, feedback, learning analysis, transcription, and voice conversations.</li>
-<li><a href="https://posthog.com/privacy">PostHog</a> processes optional iOS usage analytics in the United States.</li>
-<li><a href="https://fly.io/legal/privacy-policy/">Fly.io</a> hosts the Diario API and database in the United States.</li>
-<li><a href="https://vercel.com/legal/privacy-policy">Vercel</a> hosts the web app and these public information pages. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> hosts the source repository and a GitHub Pages copy of these pages.</li>
-</ul><p>These providers may process information in the United States or other countries where they operate. Their privacy and security practices apply to their services.</p>
-<h2>Storage and deletion</h2><p>Use <strong>Reset conversation</strong> in Ask Diario to remove the messages, transcripts and summary for that language across devices. Words you saved to your vocabulary and usage limits remain.</p>
-<p>We keep your account, subscription records, exercises, vocabulary, reading history, transcripts, feedback, and progress while your account remains active. Go to <strong>Settings → Delete account</strong> to request permanent deletion. Diario removes your active application data and requests deletion of your Clerk sign-in account. If Clerk is temporarily unavailable, the request is queued and retried automatically.</p>
-<p>We retain a minimal deletion record containing your account identifier and deletion timestamps to prevent old authentication tokens from recreating the account and to complete retries. Restricted backup copies and operational records may remain until they expire or are removed under the hosting providers’ retention policies. They are not available through the app. Contact us about access, correction, or deletion requests, including backup or provider-held data.</p>
-<p>Signing out clears this device’s loaded account data, API cache, and shared widget snapshot. Signing out does not delete your server account. If you have an App Store subscription, manage or cancel it through Apple; deleting an app account does not cancel an Apple subscription.</p>
-<h2>Children</h2><p>Diario is not directed at children under 13. If you believe a child under 13 has provided personal information, contact us so we can investigate and remove it. Do not put sensitive personal information about yourself or others in practice exercises.</p>
-<h2>Changes and contact</h2><p>We will publish updates here with a revised effective date. Material changes to AI sharing will require a new permission choice. For privacy requests or questions, email <a href="mailto:info@boliapps.com">info@boliapps.com</a>.</p></main><nav aria-label="Diario pages"><a href="marketing.html">Diario</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-use.html">Terms of Use</a><a href="support.html">Support</a></nav></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Diario handles your practice, audio, subscription records, website storage and optional analytics, and how to manage your data.">
+  <title>Diario · Privacy Policy</title>
+  <link rel="stylesheet" href="legal.css">
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="https://learndiario.com/" aria-label="Diario home">Diario<span aria-hidden="true">.</span></a>
+    <nav aria-label="Diario policies and support">
+        <a href="privacy-policy.html" aria-current="page">Privacy</a>
+        <a href="terms-of-use.html">Terms</a>
+        <a href="refund-policy.html">Refunds</a>
+        <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main id="top">
+    <h1>Privacy Policy</h1>
+    <p class="date">Last updated <time datetime="2026-12-23">December 23, 2026</time></p>
+    <p>Andres Rodriguez operates Diario from British Columbia, Canada. Boli Apps is the developer’s brand. This policy covers the Diario app for iOS, our website and the information we handle when you ask for help. “We” means Diario’s operator.</p>
+    <p class="summary">You choose whether to share practice content with our AI provider. Optional iOS analytics are a separate choice. See <a href="#billing">what happens when you pay</a>, <a href="#deletion">delete your account</a> or <a href="#contact">make a privacy request</a>.</p>
+
+    <h2 id="information">What we use and why</h2>
+    <ul>
+      <li><strong>Account.</strong> We use your email address and account identifier to sign you in and sync your practice. Clerk handles authentication and may receive your name or profile photo from the sign-in provider you choose.</li>
+      <li><strong>Practice.</strong> We save writing, roleplay messages, custom scenes, Ask Diario chats and summaries, voice transcripts, vocabulary and examples, reading selections, quiz answers, lessons, feedback, scores and progress assessments so you can practice and revisit your work.</li>
+      <li><strong>Preferences and activity.</strong> Your languages, levels, AI permission, exercise dates, completed lessons, streaks and voice usage help us tailor exercises, show progress and apply usage limits.</li>
+      <li><strong>Technical and support information.</strong> We use request IDs, API paths, client type, response times, errors and messages you send us to troubleshoot, answer requests and protect the service. Our providers may process IP addresses, browser and device information for these purposes.</li>
+    </ul>
+    <p>We don’t sell your personal information, show third-party ads or track you across other companies’ apps or sites for advertising. Please keep sensitive information about yourself and others out of exercises and support messages.</p>
+
+    <h2 id="billing">Payments and subscription information</h2>
+    <p>We use purchase records to confirm Pro access on the same Diario account across devices, prevent duplicate purchases, handle cancellations and refunds, answer billing questions and meet our legal obligations. We don’t send your practice content or recordings to payment providers.</p>
+    <p><strong>App Store.</strong> <a href="https://www.apple.com/legal/privacy/">Apple</a> handles payment. We use an account purchase token, transaction and product identifiers, verification times, subscription expiry and refund or revocation status. Apple doesn’t send us your card details.</p>
+    <p><strong>Web purchases marked “Sold through Link.”</strong> Stripe Managed Payments uses Sold through Link, LLC as merchant of record. Stripe and Link collect information such as your name, contact details, payment method, billing address, tax ID if provided, order information, IP address and device data. They use it to process recurring charges, calculate taxes, issue receipts, manage subscriptions, resolve disputes, prevent fraud and comply with the law. You enter payment details on their checkout page. Diario doesn’t receive your full card number or security code.</p>
+    <p>Stripe and Link may share contact and billing details, tax information, payment summaries, orders and support requests with us. We link your account to Stripe customer, checkout, subscription and price identifiers. We record billing periods, payment and cancellation status and sync times to manage access. We also keep event IDs to avoid processing the same update twice.</p>
+    <p>Stripe and Link make their own decisions about how to process information for their services. See the <a href="https://stripe.com/privacy">Stripe Privacy Policy</a>, <a href="https://link.com/privacy">Link Privacy Policy</a> and <a href="https://link.com/privacy-center">Link Privacy Center</a> for their practices, choices and requests about records they hold.</p>
+
+    <h2 id="ai">AI practice and microphone access</h2>
+    <p>Before AI practice, Diario asks permission to share information with our current AI provider, <strong>OpenAI</strong>. Depending on the feature, we send exercise text, custom scenes, messages, summaries, transcripts, vocabulary, examples, readings, selected passages, relevant lesson history, languages and levels. OpenAI generates practice material, corrections, progress analysis and replies. We don’t intentionally include your account email or credentials in prompts. AI can make mistakes.</p>
+    <p>Voice features also require microphone permission on your device or browser. Voice roleplay sends audio directly to OpenAI. Ask Diario calls stream audio through Diario’s server to OpenAI. We save transcripts, but we don’t store the raw voice recordings.</p>
+    <p>You can decline AI practice and still manage your account or read saved lessons. Choose <strong>Settings → Withdraw AI permission</strong> to block new AI requests through Diario’s API and stop pending progress analysis. This can’t recall requests already sent. A voice session already connected on another device may continue until it ends.</p>
+    <p>By default, OpenAI doesn’t train its models on API data unless the API customer opts in. OpenAI may keep content in abuse monitoring logs for up to 30 days, with exceptions for safety and legal needs. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI’s API data controls</a> for details. This retention is separate from the lessons you save in Diario.</p>
+
+    <h2 id="browser">Cookies and browser storage</h2>
+    <p>Diario and Clerk use cookies and browser storage to keep you signed in and remember preferences such as the language you last practiced. We may store a lesson route for your account in the current tab to take you back after billing. Some preferences remain after sign-out. Clearing site data removes local settings and may sign you out. It doesn’t delete your account.</p>
+    <p>On their payment pages, Stripe and Link may use cookies or similar technologies for checkout, security and fraud prevention. Their privacy policies explain these uses.</p>
+
+    <h2 id="analytics">Optional usage analytics on iOS</h2>
+    <p>Analytics are off by default. You can turn on <strong>Share usage analytics</strong> during setup or in <strong>Settings → Privacy and support</strong>. You can use Diario without sharing analytics. Your choice is separate from AI permission.</p>
+    <p>If you turn this on, we send PostHog the time of certain actions, app name, platform, version, build and a random identifier for your account on this installation. Actions include opening the app, finishing setup, using Ask Diario, looking up or saving a word, starting or completing lessons, viewing Pro and tapping Subscribe. We may include the activity type or where you saved a word.</p>
+    <p>These events exclude your name, email, sign-in ID, lesson content, messages, audio, saved words, scores and purchase records. We don’t record your screen. PostHog receives your IP address when you connect. We request that it skip location enrichment and use a placeholder for the event’s IP field.</p>
+    <p>Signing out pauses analytics and keeps your choice for your next sign-in on this device. Turning analytics off stops new events and removes the local identifier. If you turn it back on, you get a new identifier. Turning analytics off or deleting your account doesn’t erase events already sent. They expire under our PostHog project’s retention settings.</p>
+
+    <h2 id="providers">Other providers and international processing</h2>
+    <ul>
+      <li><a href="https://clerk.com/legal/privacy">Clerk</a> manages sign-in and sessions. <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> powers AI practice, transcription and spoken replies.</li>
+      <li><a href="https://posthog.com/privacy">PostHog</a> processes optional iOS analytics in the United States.</li>
+      <li><a href="https://fly.io/legal/privacy-policy/">Fly.io</a> hosts our API and database in the United States. <a href="https://vercel.com/legal/privacy-policy">Vercel</a> hosts the website. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> hosts the source repository and a copy of our public information pages.</li>
+      <li>Our email forwarding and mailbox providers process messages and attachments you send to support so we can respond.</li>
+    </ul>
+    <p>Your personal information may be transferred to, stored in and processed in countries outside Canada, including the United States. It may be disclosed to courts, governments or law enforcement as required by the laws of those countries.</p>
+
+    <h2 id="deletion">How long we keep data and what deletion does</h2>
+    <p>We keep your account, saved practice, progress and subscription records while your account is active. <strong>Reset conversation</strong> in Ask Diario removes the messages, transcripts and summary for that language across devices. Saved vocabulary and usage limits remain.</p>
+    <p>Signing out leaves the account in place. On iOS it clears the loaded account data, API cache and shared widget snapshot on that device. To permanently remove the account and active practice data, confirm <strong>Settings → Delete account</strong>. You lose access immediately. We request deletion of your sign-in account from Clerk and retry if needed.</p>
+    <p>We remove the active web billing link and request cancellation of your web subscription. We keep the Stripe customer ID and retry details until cancellation processing finishes. Deletion doesn’t automatically issue a refund or cancel an Apple subscription. See <a href="terms-of-use.html#cancellation">how to stop renewals</a>.</p>
+    <p>We retain the account identifier and deletion timestamps to prevent reuse of old sign-in tokens and complete deletion requests. Restricted backups and operational logs may remain until they expire. We may keep support correspondence and limited billing or event records as needed to resolve disputes, prevent duplicate processing or meet legal recordkeeping obligations. Account deletion doesn’t erase transaction records held by Apple, Stripe or Link. Their own retention policies apply.</p>
+
+    <h2 id="children">Children</h2>
+    <p>Diario isn’t directed at children under 13. If you believe a child under 13 has provided personal information, please contact us so we can investigate and remove it.</p>
+
+    <h2 id="contact">Privacy requests and complaints</h2>
+    <p>Email Diario’s privacy officer at <a href="mailto:support@learndiario.com?subject=Privacy%20request">support@learndiario.com</a> to ask about our practices, access or correct your information, request deletion or raise a privacy concern. Describe your request and how to reach you. We may need to verify your identity. We’ll investigate and respond. Don’t send passwords or sign-in codes.</p>
+    <p>You can also contact the privacy regulator where you live. In British Columbia, see the <a href="https://oipc.bc.ca/for-the-public/how-do-I-make-a-complaint/">Information and Privacy Commissioner’s complaint process</a>.</p>
+    <p>We’ll publish revisions here with an updated date. Material changes to how we share data for AI practice will require a new permission choice.</p>
+  </main>
+  <footer>
+    <a href="mailto:support@learndiario.com">support@learndiario.com</a>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
