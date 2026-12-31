@@ -19,7 +19,7 @@
   </header>
   <main id="top">
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated <time datetime="2026-12-23">December 23, 2026</time></p>
+    <p class="date">Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
     <p>Andres Rodriguez operates Diario from British Columbia, Canada. Boli Apps is the developer’s brand. This policy covers the Diario app for iOS, our website and the information we handle when you ask for help. “We” means Diario’s operator.</p>
     <p class="summary">You choose whether to share practice content with our AI provider. Optional iOS analytics are a separate choice. See <a href="#billing">what happens when you pay</a>, <a href="#deletion">delete your account</a> or <a href="#contact">make a privacy request</a>.</p>
 
@@ -37,6 +37,7 @@
     <p><strong>App Store.</strong> <a href="https://www.apple.com/legal/privacy/">Apple</a> handles payment. We use an account purchase token, transaction and product identifiers, verification times, subscription expiry and refund or revocation status. Apple doesn’t send us your card details.</p>
     <p><strong>Web purchases marked “Sold through Link.”</strong> Stripe Managed Payments uses Sold through Link, LLC as merchant of record. Stripe and Link collect information such as your name, contact details, payment method, billing address, tax ID if provided, order information, IP address and device data. They use it to process recurring charges, calculate taxes, issue receipts, manage subscriptions, resolve disputes, prevent fraud and comply with the law. You enter payment details on their checkout page. Diario doesn’t receive your full card number or security code.</p>
     <p>Stripe and Link may share contact and billing details, tax information, payment summaries, orders and support requests with us. We link your account to Stripe customer, checkout, subscription and price identifiers. We record billing periods, payment and cancellation status and sync times to manage access. We also keep event IDs to avoid processing the same update twice.</p>
+    <p>When you accept a web subscription agreement, we save a copy of the terms you selected and the checkout reference. We use your checkout name and email, payment date, amounts, taxes and subscription period to send your copy after payment. We keep the invoice reference, delivery status and message identifier to follow up on delivery problems. The confirmation is separate from Link’s receipt.</p>
     <p>Stripe and Link make their own decisions about how to process information for their services. See the <a href="https://stripe.com/privacy">Stripe Privacy Policy</a>, <a href="https://link.com/privacy">Link Privacy Policy</a> and <a href="https://link.com/privacy-center">Link Privacy Center</a> for their practices, choices and requests about records they hold.</p>
 
     <h2 id="ai">AI practice and microphone access</h2>
@@ -59,7 +60,8 @@
     <ul>
       <li><a href="https://clerk.com/legal/privacy">Clerk</a> manages sign-in and sessions. <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> powers AI practice, transcription and spoken replies.</li>
       <li><a href="https://posthog.com/privacy">PostHog</a> processes optional iOS analytics in the United States.</li>
-      <li><a href="https://fly.io/legal/privacy-policy/">Fly.io</a> hosts our API and database in the United States. <a href="https://vercel.com/legal/privacy-policy">Vercel</a> hosts the website. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> hosts the source repository and a copy of our public information pages.</li>
+      <li><a href="https://fly.io/legal/privacy-policy/">Fly.io</a> hosts our API and database in the United States. <a href="https://vercel.com/legal/privacy-policy">Vercel</a> hosts the website. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> hosts the source repository and a copy of our public information pages. A temporary GitHub Actions runner processes our database to create and test encrypted backups. We retain these encrypted backups for 14 days.</li>
+      <li>When we send your web purchase confirmation through Resend, it processes your email address, the contents of the confirmation and delivery information.</li>
       <li>Our email forwarding and mailbox providers process messages and attachments you send to support so we can respond.</li>
     </ul>
     <p>Your personal information may be transferred to, stored in and processed in countries outside Canada, including the United States. It may be disclosed to courts, governments or law enforcement as required by the laws of those countries.</p>
@@ -67,7 +69,7 @@
     <h2 id="deletion">How long we keep data and what deletion does</h2>
     <p>We keep your account, saved practice, progress and subscription records while your account is active. <strong>Reset conversation</strong> in Ask Diario removes the messages, transcripts and summary for that language across devices. Saved vocabulary and usage limits remain.</p>
     <p>Signing out leaves the account in place. On iOS it clears the loaded account data, API cache and shared widget snapshot on that device. To permanently remove the account and active practice data, confirm <strong>Settings → Delete account</strong>. You lose access immediately. We request deletion of your sign-in account from Clerk and retry if needed.</p>
-    <p>We remove the active web billing link and request cancellation of your web subscription. We keep the Stripe customer ID and retry details until cancellation processing finishes. Deletion doesn’t automatically issue a refund or cancel an Apple subscription. See <a href="terms-of-use.html#cancellation">how to stop renewals</a>.</p>
+    <p>We remove the active web billing link and request cancellation of your web subscription. We keep the Stripe customer ID and retry details for the cancellation process until it finishes. Limited purchase and confirmation records can remain after deletion for billing support and recordkeeping. Deletion doesn’t automatically issue a refund or cancel an Apple subscription. See <a href="terms-of-use.html#cancellation">how to stop renewals</a>.</p>
     <p>We retain the account identifier and deletion timestamps to prevent reuse of old sign-in tokens and complete deletion requests. Restricted backups and operational logs may remain until they expire. We may keep support correspondence and limited billing or event records as needed to resolve disputes, prevent duplicate processing or meet legal recordkeeping obligations. Account deletion doesn’t erase transaction records held by Apple, Stripe or Link. Their own retention policies apply.</p>
 
     <h2 id="children">Children</h2>
